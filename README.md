@@ -1,6 +1,6 @@
 # LunarMind
 
-LunarMind (this repository, `llm-lunch-rocket-simulator-`) is a reinforcement learning project for people curious about how reward design shapes learning: a PPO agent tries to learn to land a 2D rocket by trial and error, and an optional language model controller can fly the same rocket for comparison. The rocket moves only because forces are integrated, and the agent moves it only by choosing a thruster. There is no scripted landing.
+LunarMind (this repository, `llm_lunch_rocket_simulator`) is a reinforcement learning project for people curious about how reward design shapes learning: a PPO agent tries to learn to land a 2D rocket by trial and error, and an optional language model controller can fly the same rocket for comparison. The rocket moves only because forces are integrated, and the agent moves it only by choosing a thruster. There is no scripted landing.
 
 The default reward is the requested baseline:
 
@@ -164,6 +164,6 @@ The simulator, training loop, storage, API and dashboard work and are tested. Wh
 
 ## Licence
 
-No licence file is included, so all rights are reserved by default.
+MIT. See [LICENSE](LICENSE).
 
 More of my work: https://cv.omnitest.dev/

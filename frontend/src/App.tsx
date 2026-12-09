@@ -77,7 +77,7 @@ function Overview({ onNavigate }: { onNavigate: (page: Page) => void }) {
         <section className="panel checklist">
           <h2>First flight</h2>
           <button onClick={() => onNavigate("simulator")}>1. Fly it yourself with the arrow keys and space</button>
-          <button onClick={() => onNavigate("simulator")}>2. Watch a random agent, then the safe and crash physics demonstrations</button>
+          <button onClick={() => onNavigate("simulator")}>2. Watch a random agent, then the safe and crash physics runs</button>
           <button onClick={() => onNavigate("training")}>3. Start a PPO run and keep the step-0 checkpoint</button>
           <button onClick={() => onNavigate("analytics")}>4. Read the reward curve from stored training episodes</button>
           <button onClick={() => onNavigate("replay")}>5. Replay a recorded flight and its reward breakdown</button>
@@ -213,9 +213,9 @@ function Simulator() {
             <option value="random">Random</option>
             <option value="ppo">PPO checkpoint</option>
             <option value="llm">LLM baseline</option>
-            <option value="demo-safe">Physics demo: gentle drop</option>
-            <option value="demo-crash">Physics demo: fast impact</option>
-            <option value="demo-tilt">Physics demo: tilted impact</option>
+            <option value="demo-safe">Physics run: gentle drop</option>
+            <option value="demo-crash">Physics run: fast impact</option>
+            <option value="demo-tilt">Physics run: tilted impact</option>
           </select>
         </label>
         {mode === "ppo" && (
